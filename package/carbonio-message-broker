@@ -93,7 +93,6 @@ nohup carbonio-message-broker-cleanup >>/var/log/carbonio/message-broker/cleanup
 
 trap - EXIT
 
-rc=$?
 cat << 'EOF'
 
 Sidecar Config (overridable by /etc/zextras/service-discover/carbonio-message-broker.env, apply with carbonio-message-broker setup)
@@ -106,4 +105,3 @@ Sidecar Config (overridable by /etc/zextras/service-discover/carbonio-message-br
 └────────────────┴─────────┘
 
 EOF
-exit "${rc}"
