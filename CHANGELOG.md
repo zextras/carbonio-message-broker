@@ -1,3 +1,9 @@
+## [0.5.34](https://github.com/zextras/carbonio-message-broker/compare/v0.5.33...v0.5.34) (2026-11-30)
+
+### Bug Fixes
+
+* [CO-4921] render the service-discover hcl from a packaged template ([#132](https://github.com/zextras/carbonio-message-broker/issues/132)) ([406ec2e](https://github.com/zextras/carbonio-message-broker/commit/406ec2ec519d753938874fb38d450b017f170d48))
+
 ## [0.5.33](https://github.com/zextras/carbonio-message-broker/compare/v0.5.32...v0.5.33) (2026-11-26)
 
 ## [0.5.32](https://github.com/zextras/carbonio-message-broker/compare/v0.5.31...v0.5.32) (2026-11-26)
