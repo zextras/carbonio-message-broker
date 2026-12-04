@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM docker.io/library/alpine:3.23 AS consul-template
+FROM --platform=$BUILDPLATFORM docker.io/library/alpine:3.25 AS consul-template
 ARG TARGETARCH
 ARG CONSUL_TEMPLATE_VERSION=0.42.1
 RUN apk add --no-cache curl unzip && \
