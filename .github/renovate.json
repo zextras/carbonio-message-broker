@@ -5,5 +5,20 @@
     "github>zextras/infra-renovate-config:docker",
     "github>zextras/infra-renovate-config:carbonioPlatform",
     "github>zextras/infra-renovate-config:groupByUpdateType"
+  ],
+  "packageRules": [
+    {
+      "description": "RabbitMQ 4.3 drops Mnesia and needs every stable feature flag enabled on the running node before the upgrade, with no way back: minor and major updates wait for approval in the Dependency Dashboard. Its own branch keeps the approval from holding back the grouped minor updates.",
+      "matchPackageNames": [
+        "docker.io/library/rabbitmq",
+        "rabbitmq"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "major"
+      ],
+      "groupName": "RabbitMQ server",
+      "dependencyDashboardApproval": true
+    }
   ]
 }
