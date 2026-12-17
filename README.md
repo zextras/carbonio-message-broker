@@ -25,6 +25,21 @@ queue replicas away and leaves the cluster, which deletes the node's data. A sto
 start it first, or run `rabbitmqctl forget_cluster_node <node>` on another node. On a 2-node cluster
 that last option fails, since the remaining node has no majority.
 
+## Tests
+
+`tests/` starts real brokers and a Consul server with Testcontainers, so it needs Docker. It builds
+`docker/Dockerfile` and checks cluster formation, the shared cookie, users, feature flags, queue types,
+node failures, majority loss, leaving and rejoining, and upgrades from the previous release.
+
+```bash
+go test ./tests/
+```
+
+`BROKER_PERF=1 go test ./tests/ -run TestPerf -v -timeout 90m` measures throughput, failover and
+scale-down on 1, 3 and 5 nodes; compare its numbers only between runs on the same machine.
+
+Once a new RabbitMQ version ships, set `previousRabbitMQ` in `tests/upgrade_test.go` to it.
+
 [contributors-badge]: https://img.shields.io/github/contributors/zextras/carbonio-message-broker "Contributors"
 [contributors]: https://github.com/zextras/carbonio-message-broker/graphs/contributors "Contributors"
 [activity-badge]: https://img.shields.io/github/commit-activity/m/zextras/carbonio-message-broker "Activity"
