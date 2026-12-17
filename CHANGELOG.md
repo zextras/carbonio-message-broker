@@ -1,3 +1,51 @@
+## [0.5.43](https://github.com/zextras/carbonio-message-broker/compare/v0.5.42...v0.5.43) (2026-12-15)
+
+## [0.5.42](https://github.com/zextras/carbonio-message-broker/compare/v0.5.41...v0.5.42) (2026-12-15)
+
+## [0.5.41](https://github.com/zextras/carbonio-message-broker/compare/v0.5.40...v0.5.41) (2026-12-14)
+
+## [0.5.40](https://github.com/zextras/carbonio-message-broker/compare/v0.5.39...v0.5.40) (2026-12-10)
+
+## [0.5.39](https://github.com/zextras/carbonio-message-broker/compare/v0.5.38...v0.5.39) (2026-12-10)
+
+## [0.5.38](https://github.com/zextras/carbonio-message-broker/compare/v0.5.37...v0.5.38) (2026-12-07)
+
+## [0.5.37](https://github.com/zextras/carbonio-message-broker/compare/v0.5.36...v0.5.37) (2026-12-03)
+
+## [0.5.36](https://github.com/zextras/carbonio-message-broker/compare/v0.5.35...v0.5.36) (2026-12-01)
+
+## [0.5.35](https://github.com/zextras/carbonio-message-broker/compare/v0.5.34...v0.5.35) (2026-12-01)
+
+## [0.5.34](https://github.com/zextras/carbonio-message-broker/compare/v0.5.33...v0.5.34) (2026-11-30)
+
+### Bug Fixes
+
+* [CO-4921] render the service-discover hcl from a packaged template ([#132](https://github.com/zextras/carbonio-message-broker/issues/132)) ([406ec2e](https://github.com/zextras/carbonio-message-broker/commit/406ec2ec519d753938874fb38d450b017f170d48))
+
+## [0.5.33](https://github.com/zextras/carbonio-message-broker/compare/v0.5.32...v0.5.33) (2026-11-26)
+
+## [0.5.32](https://github.com/zextras/carbonio-message-broker/compare/v0.5.31...v0.5.32) (2026-11-26)
+
+## [0.5.31](https://github.com/zextras/carbonio-message-broker/compare/v0.5.30...v0.5.31) (2026-11-24)
+
+## [0.5.30](https://github.com/zextras/carbonio-message-broker/compare/v0.5.29...v0.5.30) (2026-11-20)
+
+## [0.5.29](https://github.com/zextras/carbonio-message-broker/compare/v0.5.28...v0.5.29) (2026-11-19)
+
+### Bug Fixes
+
+* **setup:** delete legacy ws-collaboration per-user exchanges ([#121](https://github.com/zextras/carbonio-message-broker/issues/121)) ([6df1147](https://github.com/zextras/carbonio-message-broker/commit/6df11474fa4f453bfd03ed7777a844fd3258a75e))
+
+## [0.5.28](https://github.com/zextras/carbonio-message-broker/compare/v0.5.27...v0.5.28) (2026-11-19)
+
+## [0.5.27](https://github.com/zextras/carbonio-message-broker/compare/v0.5.26...v0.5.27) (2026-11-17)
+
+### Bug Fixes
+
+* [CO-3502] bind the message-broker sidecar to its service lifecycle ([#125](https://github.com/zextras/carbonio-message-broker/issues/125)) ([92b5425](https://github.com/zextras/carbonio-message-broker/commit/92b5425532299cc49c8a7654190a25a20f48c2a0))
+
+## [0.5.26](https://github.com/zextras/carbonio-message-broker/compare/v0.5.25...v0.5.26) (2026-11-17)
+
 ## [0.5.25](https://github.com/zextras/carbonio-message-broker/compare/v0.5.24...v0.5.25) (2026-11-13)
 
 ### Bug Fixes

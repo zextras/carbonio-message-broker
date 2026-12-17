@@ -1,6 +1,6 @@
 # Consul CLI stage: pinned to TARGETPLATFORM so the arm64 image gets the arm64
 # binary. No RUN in any target-platform stage — the build is QEMU-free.
-FROM --platform=$TARGETPLATFORM docker.io/hashicorp/consul:1.21 AS consul
+FROM --platform=$TARGETPLATFORM docker.io/hashicorp/consul:1.22 AS consul
 
 FROM docker.io/library/rabbitmq:4.4.0-management-alpine
 
@@ -14,6 +14,7 @@ COPY --from=consul /bin/consul /usr/local/bin/consul
 
 # Setup script + entrypoint (COPY --chmod avoids a target-arch RUN — QEMU-free)
 COPY --chmod=755 package/carbonio-message-broker-setup-users /usr/local/bin/carbonio-message-broker-setup-users
+COPY --chmod=755 package/carbonio-message-broker-cleanup /usr/local/bin/carbonio-message-broker-cleanup
 COPY --chmod=755 docker/entrypoint.sh /usr/local/bin/carbonio-message-broker-entrypoint
 
 ENV CONSUL_SETUP=false
