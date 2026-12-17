@@ -5,7 +5,7 @@ COOKIE_KEY=carbonio-message-broker-clustered/erlang-cookie
 
 # Every node must share the cookie: the first one to start stores it, the others read it.
 write_cluster_cookie() {
-  consul kv put -token-file="$TOKEN_FILE" -cas -modify-index=0 "$COOKIE_KEY" "$(openssl rand -hex 32)" >/dev/null 2>&1
+  openssl rand -hex 32 | consul kv put -token-file="$TOKEN_FILE" -cas -modify-index=0 "$COOKIE_KEY" - >/dev/null 2>&1
   local cookie
   cookie=$(consul kv get -token-file="$TOKEN_FILE" "$COOKIE_KEY") && [ -n "$cookie" ] || return 1
   printf '%s' "$cookie" > "$HOME/.erlang.cookie" && chmod 600 "$HOME/.erlang.cookie"

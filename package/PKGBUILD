@@ -8,7 +8,7 @@ arch=('any')
 license=("MPL-2.0")
 section="utils"
 priority="optional"
-_tag=4.4.0
+_tag=4.4.2
 depends__apt=(
   "adduser"
   "carbonio-erlang"
@@ -77,10 +77,10 @@ backup=(
   "etc/carbonio/message-broker/conf.d/rabbitmq.conf"
 )
 sha256sums=(
-  'e6fb6eb6b0d26d96efe7e726f694d19a9c1cd89bbe9344a8bfd4c020095a6278'
+  'aea17011c22c2bcb09266c7ac9295ac1c0a35ceebb947d9649f13addcb8d5d64'
   '51b9ccd75a832f2cc8840b7f83e2727b58ec5d8239354357d648f9965c902e47'
   '9dbc0f39499377a1e289cb5164fd2e516d8e5bf1d0f35c0885272fde359f2abc'
-  'f3ced58caf69ae02c0dbc56f05113de5c8564c1994667eb3b4fddf74a4508553'
+  '19ddc188ca11bd408f2887c38b3a871788f04f6e938f9970718c9508e34934ea'
   '2389b35d8f79dfd73936b6ac9691f3ec11c0040703adba93c35af6147cbbd3b1'
   '8e766c95b17507e27c269e5e80d9f174b4e27063a1d2dafb43f62e6b4d5aa422'
   'b14a52210ecad28934bebec41304abd53b408c51c0f2c3fdf00730614031e52c'
