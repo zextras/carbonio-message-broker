@@ -19,6 +19,8 @@ library(
 // leaves those makedeps unresolvable. prepare: true triggers 'yap prepare' before building.
 dt3_pipeline(
     repoName: 'carbonio-message-broker',
+    // Testcontainers suite in tests/: the Docker image and package config against a real Consul and cluster.
+    goTest: true,
     packaging: [
         prepare: true,
         addCarbonioRepos: true,
