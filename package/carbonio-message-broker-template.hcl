@@ -17,10 +17,29 @@ services {
     sidecar_service {
       proxy {
         local_service_address = "127.78.0.18"
+        expose {
+          paths = [
+            {
+              path            = "/metrics"
+              local_path_port = 15692
+              listener_port   = 21516
+            },
+            {
+              path            = "/metrics/detailed"
+              local_path_port = 15692
+              listener_port   = 21517
+            }
+          ]
+        }
       }
     }
   }
 
   name = "carbonio-message-broker"
   port = 10000
+  tags = ["prometheus-exporter"]
+  meta = {
+    prom_port          = "21516"
+    prom_port_detailed = "21517"
+  }
 }

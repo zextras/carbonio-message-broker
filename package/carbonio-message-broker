@@ -78,6 +78,8 @@ EOF
     systemctl daemon-reload
 fi
 
+rm -f /etc/zextras/service-discover/carbonio-prometheus-rabbit-exporter.hcl
+
 consul reload
 
 
