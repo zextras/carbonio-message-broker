@@ -8,11 +8,20 @@
 {{ $check_timeout := "1s" }}{{ if env "CHECK_TIMEOUT" | regexMatch $duration }}{{ $check_timeout = env "CHECK_TIMEOUT" }}{{ end -}}
 {{ $check_interval := "5s" }}{{ if env "CHECK_INTERVAL" | regexMatch $duration }}{{ $check_interval = env "CHECK_INTERVAL" }}{{ end -}}
 services {
-  check {
-    tcp      = "127.78.0.18:10000"
-    timeout  = "{{ $check_timeout }}"
-    interval = "{{ $check_interval }}"
-  }
+  checks = [
+    {
+      tcp      = "127.78.0.18:10000"
+      timeout  = "{{ $check_timeout }}"
+      interval = "{{ $check_interval }}"
+    },
+    {
+      # a hung broker still accepts TCP connections; only RabbitMQ itself can answer this
+      http     = "http://127.78.0.18:15692/metrics/detailed?family=queue_coarse_metrics"
+      timeout  = "2s"
+      interval = "{{ $check_interval }}"
+      failures_before_critical = 2
+    },
+  ]
   connect {
     sidecar_service {
       proxy {
