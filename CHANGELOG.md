@@ -1,3 +1,9 @@
+## [0.6.0](https://github.com/zextras/carbonio-message-broker/compare/v0.5.48...v0.6.0) (2026-12-29)
+
+### Features
+
+* [CO-5084] expose RabbitMQ metrics through the Consul sidecar ([#148](https://github.com/zextras/carbonio-message-broker/issues/148)) ([322b026](https://github.com/zextras/carbonio-message-broker/commit/322b026df79de167968b7c95197fc22c6eb5b0a4))
+
 ## [0.5.48](https://github.com/zextras/carbonio-message-broker/compare/v0.5.47...v0.5.48) (2026-12-28)
 
 ## [0.5.47](https://github.com/zextras/carbonio-message-broker/compare/v0.5.46...v0.5.47) (2026-12-27)

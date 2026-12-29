@@ -1,5 +1,5 @@
 pkgname="carbonio-message-broker"
-pkgver="0.5.48"
+pkgver="0.6.0"
 pkgrel="SNAPSHOT"
 pkgdesc="Carbonio message broker"
 url="https://www.zextras.com/"
