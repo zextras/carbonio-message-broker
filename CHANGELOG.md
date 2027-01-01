@@ -1,3 +1,5 @@
+## [0.6.1](https://github.com/zextras/carbonio-message-broker/compare/v0.6.0...v0.6.1) (2027-01-01)
+
 ## [0.6.0](https://github.com/zextras/carbonio-message-broker/compare/v0.5.48...v0.6.0) (2026-12-29)
 
 ### Features
